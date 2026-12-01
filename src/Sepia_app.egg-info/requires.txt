@@ -1,0 +1,5 @@
+sepia-api<1,>=0.1
+
+[dev]
+build>=1.2
+twine>=5

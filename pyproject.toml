@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Sepia-app"
+version = "0.1.0"
+description = "Desktop application for creating and exporting Sepia projects"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Inkfish-Labs" }]
+keywords = ["flowchart", "diagram", "sepia", "inkfish labs", "desktop", "tkinter"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Win32 (MS Windows)",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Visualization",
+]
+dependencies = [
+    "sepia-api>=0.1,<1",
+]
+
+[project.optional-dependencies]
+dev = ["build>=1.2", "twine>=5"]
+
+[project.scripts]
+Sepia = "sepia_app.desktop:main"
+
+[project.urls]
+Homepage = "https://inkfish-labs.github.io/"
+Documentation = "https://inkfish-labs.github.io/"
+
+[tool.setuptools.packages.find]
+where = ["src"]

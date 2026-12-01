@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/Sepia_app.egg-info/PKG-INFO
+src/Sepia_app.egg-info/SOURCES.txt
+src/Sepia_app.egg-info/dependency_links.txt
+src/Sepia_app.egg-info/entry_points.txt
+src/Sepia_app.egg-info/requires.txt
+src/Sepia_app.egg-info/top_level.txt
+src/sepia_app/__init__.py
+src/sepia_app/__main__.py
+src/sepia_app/desktop.py

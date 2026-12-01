@@ -1,0 +1,56 @@
+Metadata-Version: 2.4
+Name: Sepia-app
+Version: 0.1.0
+Summary: Desktop application for creating and exporting Sepia projects
+Author: Inkfish-Labs
+Project-URL: Homepage, https://inkfish-labs.github.io/
+Project-URL: Documentation, https://inkfish-labs.github.io/
+Keywords: flowchart,diagram,sepia,inkfish labs,desktop,tkinter
+Classifier: Development Status :: 3 - Alpha
+Classifier: Environment :: Win32 (MS Windows)
+Classifier: Programming Language :: Python :: 3
+Classifier: Topic :: Scientific/Engineering :: Visualization
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: sepia-api<1,>=0.1
+Provides-Extra: dev
+Requires-Dist: build>=1.2; extra == "dev"
+Requires-Dist: twine>=5; extra == "dev"
+
+# LabPlotLib Flow application
+
+Tkinter desktop client for creating, editing, and exporting flowcharts.
+
+## Install
+
+```powershell
+python -m pip install labplotlib-flow-app
+labplotlib-flow
+```
+
+## Development setup
+
+From the original `Flow` folder:
+
+```powershell
+python -m pip install -e .\api
+python -m pip install -e .\application
+labplotlib-flow
+```
+
+The application imports the public API from `flowchart_api`. It does not
+duplicate the model or rendering logic.
+
+Tkinter is required and is included with the standard Windows Python installer.
+
+## Build for PyPI
+
+Build this project after the matching `labplotlib-flow-api` version has been
+published:
+
+```powershell
+python -m build
+python -m twine check dist/*
+python -m twine upload --repository testpypi dist/*
+python -m twine upload dist/*
+```
